@@ -15,7 +15,7 @@ Items can be fairly simple and only have one required element, the item name.
 
 ### Valid terms and their meanings
 
-Desc: Description of ability
+Desc: Description of item
 
 Total Cost: Total cost of building the item
 
