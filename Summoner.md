@@ -4,7 +4,16 @@ There are also distinct differences between ranked and unranked. Some stats may 
 
 ### Basic tweet structure and examples
 @Askleague Summoner [Summonername] ? [value] [champion] [unranked] [season] [mode]
-@Askleague Summoner Tester Summoner ? wins unranked 2016 aram
+
+@Askleague Summoner Test Summoner ? Wins Unranked 2016 Aram
+
+@Askleague Summoner Test Summoner ? Minions Killed 2014 Unranked 5v5
+
+@Askleague Summoner Test Summoner ? Gold Twisted Fate Ranked 2015
+
+@Askleague Summoner Test Summoner ? Penta Kills Riven Ranked
+
+@Askleague Summoner Test Summoner ? Deaths Ranked 2013
 
 #### Primary valid terms and their meanings
 Ranked: Pulls data from ranked info. If no champion is specified, cumulative data from all champions is returned
