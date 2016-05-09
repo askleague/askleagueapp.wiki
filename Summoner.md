@@ -15,7 +15,7 @@ There are also distinct differences between ranked and unranked. Some stats may 
 
 @Askleague Summoner Test Summoner ? Deaths Ranked 2013
 
-#### Primary valid terms and their meanings
+### Primary valid terms and their meanings
 Ranked: Pulls data from ranked info. If no champion is specified, cumulative data from all champions is returned
 
 Unranked: Pulls data from unranked info. If no mode is specified, data from normal 5v5 is returned
