@@ -21,7 +21,7 @@ Unranked: Pulls data from unranked info. If no mode is specified, data from norm
 
 Champion: Any currently playable champion can be placed in here. This only applies to Ranked data.
 
-#### Valid value terms and their meanings
+### Valid value terms and their meanings
 Triple Kills: Total number of triple kills
 
 Damage Taken: Total damage taken
@@ -88,7 +88,7 @@ Spells: Number of spells cast
 
 Most Deaths: Max number of deaths
 
-#### Valid mode terms and their meanings
+### Valid mode terms and their meanings
 
 Unranked 5v5: Summoner's Rift unranked games
 
